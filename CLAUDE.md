@@ -8,6 +8,7 @@ This repository turns the user's Mac into a **Claude Code lane** for the MBS AI 
 2. **Run the installer:** `bash install.sh` (it's in this repo root). It installs Claude Code if missing, installs the MBS Runner app to `/Applications`, registers this Mac with the router, and launches it into the menubar. Show the user its output.
 3. **Check Claude Code sign-in:** look for `"oauthAccount"` in `~/.claude.json` (e.g. `grep -q '"oauthAccount"' ~/.claude.json`). If it's missing, tell the user to sign in — run `claude` then type `/login`, or open the Runner from the menubar → **Terminal** tab → **Sign in** — using a **Claude subscription** account. This is the account the lane serves with; you cannot do the sign-in for them.
 4. **Name the final human step:** tell the user the last step is to **ask the owner to approve this Mac** in the MBS console. The moment it's approved, the lane goes live, joins the pool, and auto-updates forever.
+5. **(Optional) More engines:** the Runner can serve other AI CLIs too — e.g. **OpenAI Codex** (`codex login`, a ChatGPT subscription). The dashboard's **Engines** panel shows each engine's state; the user signs into whichever they want this Mac to serve, and the owner approves it for that engine's lane. Claude Code is enough to start.
 
 ## Rules
 
