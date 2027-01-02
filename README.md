@@ -1,6 +1,8 @@
 # MBS Runner
 
-Turn your Mac into a free **Claude Code lane** for the MBS AI router. The MBS Runner is a tiny menubar app that serves AI requests for the team's apps using **your own Claude subscription** — in the background, for free. It serves only while it's running, carries no keys, and does nothing until an owner approves your Mac.
+Turn your Mac into a free **AI lane** for the MBS AI router. The MBS Runner is a tiny menubar app that serves AI requests for the team's apps using **your own AI CLI subscriptions** — in the background, for free. It serves only while it's running, carries no keys, and does nothing until an owner approves your Mac.
+
+Each AI CLI it can serve is an **engine**. Today: **Claude Code** (Anthropic) and **OpenAI Codex**; a Mac can serve several at once, each on its own lane.
 
 ---
 
@@ -33,10 +35,21 @@ Full walkthrough, verification, and troubleshooting: **[ONBOARDING.md](ONBOARDIN
 
 ---
 
+## Engines — which AIs this Mac can serve
+
+The Runner's **Engines** panel (menubar → dashboard) lists every engine and its state:
+
+| Engine | Sign in with | Subscription |
+|---|---|---|
+| **Claude Code** | `claude` → `/login` | Claude Pro / Max / Team |
+| **OpenAI Codex** | `codex login` | ChatGPT Plus / Pro |
+
+🟢 serving · 🟠 installed, awaiting a lane from the owner · grey = that CLI isn't installed. Sign into whichever engines you want this Mac to serve; the owner approves it for each engine's lane, and it serves all of them at once. More engines are added over time — you don't update anything.
+
 ## Requirements
 
 - macOS on **Apple Silicon** (M1 or newer). *(Intel build on request.)*
-- A **Claude subscription** (Pro / Max / Team) signed into Claude Code.
+- A subscription for each engine you serve — a **Claude subscription** for Claude Code, a **ChatGPT subscription** for Codex — signed into that CLI.
 - Power + network while serving — closing the lid just pauses the lane; it reconnects on its own.
 
 ## Uninstall
